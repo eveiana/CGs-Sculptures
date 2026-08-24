@@ -1,0 +1,6 @@
+{
+  "name": "Sculpture Auction House",
+  "description": "A curated contemporary sculpture auction house for Creatives Garage artists and collectors, featuring real-time bidding, artwork listings, lot provenance, and collector dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
