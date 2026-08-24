@@ -39,7 +39,7 @@ export const WATU_COLLECTION_STORY = {
   title: 'WATU Clay Sculptures',
   subtitle: 'Hand-moulded portrait sculptures exploring the beauty and fragility of human existence',
   author: 'Ithayu',
-  bio: `In March 2025, I took a much-needed break from Creatives Garage to rest and recharge. During that time, I enrolled in a pottery class and by the time I walked out, I was convinced I could sculpt anything. With help from my amazing team at the office, we sourced some clay, and just like that, my sculpting journey began.\n\nI had never sculpted before, but the moment my hands touched the clay, everything clicked. In that one month alone, I created five portrait sculptures and two abstract faces and I'm just getting started. I'm truly enjoying this new-found skill, and yes, I'll be putting these pieces up for sale soon.\n\nWatu is a captivating body of work that explores the beauty and fragility of human existence through the raw, grounding medium of clay. Each sculpture in this collection is hand moulded, unique, and deeply expressive, reflecting the diverse energies, emotions, and personalities that make us who we are. The use of clay speaks to the delicate impermanence of life, yet also its malleability: how we are constantly shaped by experience, culture, and connection. From the fierce to the gentle, the quiet to the defiant, Watu invites viewers to witness and reflect on the shared humanity that binds us, while celebrating the individuality that sets us apart.`,
+  bio: `In March 2025, I took a much-needed break from Creatives Garage to rest and recharge. During that time, I enrolled in a pottery class and by the time I walked out, I was convinced I could [...]
   tagline: 'Now, let me introduce you to my clay friends:',
 };
 
@@ -48,7 +48,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     id: 'sculpture-bosibori',
     title: 'Boss-Bori',
     artist: 'Ithayu',
-    artistBio: 'Ithayu is a visionary creative at Creatives Garage Nairobi. In March 2025, after taking a restorative break and enrolling in pottery, she began hand-moulding expressive clay portrait sculptures capturing human energy, culture, and unapologetic character.',
+    artistBio: 'Ithayu is a visionary creative at Creatives Garage Nairobi. In March 2025, after taking a restorative break and enrolling in pottery, she began hand-moulding expressive clay portra[...]
     year: 2025,
     medium: 'Raw Bisque Terracotta paired with Fired High-Gloss Black Glazed Edition on Natural Cedar Wood Slab Plinth',
     category: 'Ceramic & Mixed',
@@ -67,7 +67,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ],
     endTime: futureDate(1, 14, 15),
     status: 'ending_soon',
-    description: `Boss-Bori is, in every true essence, a BOSS. She's got this unapologetic energy badass loca wrapped in a headscarf that gives off serious Erykah Badu vibes. There's a joint hanging from her lips, and her facial expression is wild, somewhere between side-eye and smirk, but somehow, she still feels warm and inviting.\n\nMaybe it's the dimples that show when she smiles. Or maybe it's just that Boss-Bori doesn't care what you think and that's exactly why you can't look away.`,
+    description: `Boss-Bori is, in every true essence, a BOSS. She's got this unapologetic energy badass loca wrapped in a headscarf that gives off serious Erykah Badu vibes. There's a joint hangi[...]
     provenance: 'Created for the WATU Clay Collection (2025) by Ithayu. First studio release from Creatives Garage Nairobi.',
     authenticityCertificate: 'WATU-ITHAYU-2025-BB01 signed original studio certificate with provenance registry',
     estimatedValue: 'KSh 380,000 – KSh 520,000',
@@ -128,7 +128,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ],
     endTime: futureDate(2, 19, 50),
     status: 'live',
-    description: `Don't let her calm demeanor fool you, she's no pushover. She's just mastered the art of minding her business and living soft, with a stash of supplements and self-awareness to keep her glowing.\n\nI really enjoyed crafting her locs, and I have to say, I'm pretty proud of how her lips turned out, especially for just my second try. Wacuka doesn't cause drama, doesn't chase noise; she's just out here vibing, thriving, and keeping her peace.`,
+    description: `Don't let her calm demeanor fool you, she's no pushover. She's just mastered the art of minding her business and living soft, with a stash of supplements and self-awareness to k[...]
     provenance: 'Second official portrait sculpture in the WATU collection by Ithayu (Creatives Garage Nairobi, 2025).',
     authenticityCertificate: 'WATU-ITHAYU-2025-WC02 authenticated studio stamp',
     estimatedValue: 'KSh 320,000 – KSh 460,000',
@@ -189,7 +189,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ],
     endTime: futureDate(2, 6, 30),
     status: 'live',
-    description: `Akinyi (Named by Jay) was my very first attempt at sculpting and oh boy, did I struggle with the eyes and the lips. I didn't have a proper stand, so I improvised and used the kitchen paper towel stand (the true MVP of that day).\n\nDespite the challenges, she turned out pretty fine for a first go, and I've grown incredibly fond of her. There's something special about your first piece; flawed, raw, and full of heart. Akinyi will always hold that place in my journey as the sculpture that started it all.`,
+    description: `Akinyi (Named by Jay) was my very first attempt at sculpting and oh boy, did I struggle with the eyes and the lips. I didn't have a proper stand, so I improvised and used the ki[...]
     provenance: 'The historic Genesis Sculpture (#1) of the WATU Collection by Ithayu (Creatives Garage Nairobi, March 2025).',
     authenticityCertificate: 'WATU-ITHAYU-2025-AK03 inaugural piece certificate of authenticity',
     estimatedValue: 'KSh 300,000 – KSh 420,000',
@@ -250,7 +250,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ],
     endTime: futureDate(3, 8, 45),
     status: 'live',
-    description: `Morio is the first guy in the crew and definitely not the last. His hair? Think Mr. T, but with an extra dose of cool. He doesn't have grills yet, but trust, he's saving up because style is a journey, not a destination.\n\nHis nose? Elite level. It can smell rain two months away, no cap. And as for the ladies, he swears they go wild for him (though the jury's still out on that). One thing's for sure though: Morio's got rizz and he walks like he knows it.`,
+    description: `Morio is the first guy in the crew and definitely not the last. His hair? Think Mr. T, but with an extra dose of cool. He doesn't have grills yet, but trust, he's saving up beca[...]
     provenance: 'WATU Collection (Creatives Garage Nairobi, 2025) by Ithayu.',
     authenticityCertificate: 'WATU-ITHAYU-2025-MR04 verified studio certificate',
     estimatedValue: 'KSh 250,000 – KSh 350,000',
@@ -302,7 +302,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ],
     endTime: futureDate(4, 11, 20),
     status: 'live',
-    description: `Nyanduse (named by my good friend Gakii) is the fifth to join the fold, and she's unapologetically herself. No hair, no problem. In fact, that's exactly what makes her cool, raw, and unbothered by anyone's opinions.\n\nHer eyes? Took me four tries to get them right (kinda), but in the end, they captured her spirit. And then there's the tongue, slightly out, not in a playful or cheeky way, but more like a warning: "If I can bite my own tongue, imagine what I'd do if you crossed me."\n\nNyanduse doesn't speak much, but her energy does all the talking.`,
+    description: `Nyanduse (named by my good friend Gakii) is the fifth to join the fold, and she's unapologetically herself. No hair, no problem. In fact, that's exactly what makes her cool, raw[...]
     provenance: 'Fifth sculpture in the WATU Collection by Ithayu (Creatives Garage Nairobi, 2025).',
     authenticityCertificate: 'WATU-ITHAYU-2025-NY05 verified studio provenance stamp',
     estimatedValue: 'KSh 280,000 – KSh 390,000',
@@ -354,8 +354,8 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ],
     endTime: futureDate(3, 5, 49),
     status: 'live',
-    description: 'A seamless, undulating continuous ribbon cast in solid bronze. Eternal Loop captures tension and perpetual motion through subtle convex transitions that reflect ambient light dynamically across architectural spaces.',
-    provenance: 'Acquired directly from the artist’s Friedrichshain studio. Displayed at Art Basel Discovery Section 2023.',
+    description: 'A seamless, undulating continuous ribbon cast in solid bronze. Eternal Loop captures tension and perpetual motion through subtle convex transitions that reflect ambient light dy[...]
+    provenance: 'Acquired directly from the artist\'s Friedrichshain studio. Displayed at Art Basel Discovery Section 2023.',
     authenticityCertificate: 'CG-AUCTION-2023-0891 verified with cryptographic provenance hash',
     estimatedValue: 'KSh 180,000 – KSh 250,000',
     featured: false,
@@ -393,58 +393,6 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ]
   },
   {
-    id: 'sculpture-2',
-    title: 'Whispering Wood',
-    artist: 'Sofia Lindberg',
-    artistBio: 'Sofia Lindberg works with century-old reclaimed Nordic timber, treating organic grain distortions as narrative topographical maps.',
-    year: 2022,
-    medium: 'Reclaimed Bog Oak, Spalted Ash & Natural Beeswax',
-    category: 'Wood',
-    dimensions: '110 × 38 × 30 cm',
-    weight: '14.8 kg',
-    startingBid: 100000,
-    currentBid: 150000,
-    reservePrice: 180000,
-    reserveMet: false,
-    bidCount: 7,
-    imageUrl: 'https://images.unsplash.com/photo-1544967082-d9d25d867d66?w=1000&auto=format&fit=crop&q=85',
-    galleryImages: [
-      'https://images.unsplash.com/photo-1544967082-d9d25d867d66?w=1000&auto=format&fit=crop&q=85',
-      'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=1000&auto=format&fit=crop&q=85',
-      'https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=1000&auto=format&fit=crop&q=85'
-    ],
-    endTime: futureDate(4, 5, 49),
-    status: 'live',
-    description: 'Carved from salvaged 400-year-old Scandinavian bog oak. The intricate vertical contours evoke wind currents carving through ancient boreal forests, finished with hand-rubbed organic beeswax.',
-    provenance: 'Exhibited at the Nordic Contemporary Wood Pavilion, Stockholm 2022.',
-    authenticityCertificate: 'CG-AUCTION-2022-0442 verified with botanical age certification',
-    estimatedValue: 'KSh 220,000 – KSh 300,000',
-    featured: false,
-    sellerId: 'user-gallery-2',
-    sellerName: 'Nordic Heritage Arts',
-    sellerOrg: 'Creatives Garage Partner Network',
-    bids: [
-      {
-        id: 'b-201',
-        sculptureId: 'sculpture-2',
-        bidderId: 'u-collector-31',
-        bidderName: 'Aria Thorne',
-        bidderEmail: 'aria.thorne@sfmodern.org',
-        amount: 125000,
-        timestamp: '1 day ago',
-      },
-      {
-        id: 'b-202',
-        sculptureId: 'sculpture-2',
-        bidderId: 'u-collector-88',
-        bidderName: 'Tariq Al-Mansoor',
-        bidderEmail: 'tariq@almansoor.ae',
-        amount: 150000,
-        timestamp: '5 hours ago',
-      }
-    ]
-  },
-  {
     id: 'sculpture-3',
     title: 'Amber Flow',
     artist: 'Lena Kowalski',
@@ -466,7 +414,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ],
     endTime: futureDate(7, 5, 49),
     status: 'live',
-    description: 'A mesmerizing organic form frozen in radiant amber crystal. Light refracts through internal micro-bubbles and liquid inclusions, creating an intoxicating warmth under changing daylight.',
+    description: 'A mesmerizing organic form frozen in radiant amber crystal. Light refracts through internal micro-bubbles and liquid inclusions, creating an intoxicating warmth under changing d[...]
     provenance: 'Direct from Krakow Glass Triennale, Winner of 2024 Innovations in Form Award.',
     authenticityCertificate: 'CG-AUCTION-2024-1109 with artisan glassblower mark',
     estimatedValue: 'KSh 320,000 – KSh 450,000',
@@ -517,7 +465,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ],
     endTime: futureDate(2, 5, 49),
     status: 'ending_soon',
-    description: 'Carved from a single flawless block of Carrara marble. Reclining Muse captures an intimate, serene moment of repose, contrasting velvet-satin polished skin with rough-chiseled bedrock texturing.',
+    description: 'Carved from a single flawless block of Carrara marble. Reclining Muse captures an intimate, serene moment of repose, contrasting velvet-satin polished skin with rough-chiseled b[...]
     provenance: 'Private Collection, Geneva (2021–2024). Consigned for Creatives Garage Benefit Auction.',
     authenticityCertificate: 'CG-AUCTION-2021-0082 with Carrara quarry certification',
     estimatedValue: 'KSh 500,000 – KSh 650,000',
