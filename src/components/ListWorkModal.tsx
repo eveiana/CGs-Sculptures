@@ -2,11 +2,11 @@ import React, { useState } from 'react';
 import { useAuction } from '../context/AuctionContext';
 import { Sculpture, FilterCategory } from '../types';
 import { X, Upload, Sparkles, Plus, Image as ImageIcon, Check } from 'lucide-react';
-import akinyiImg from '../assets/images/akinyi_sculpture_1786703518419.jpg';
-import bosiboriImg from '../assets/images/bosibori_sculpture_1786703532369.jpg';
-import morioImg from '../assets/images/morio_sculpture_1786703547674.jpg';
-import nyanduseImg from '../assets/images/nyanduse_sculpture_1786703560478.jpg';
-import wacukaImg from '../assets/images/wacuka_sculpture_1786703573951.jpg';
+import akinyiImg from '../assets/images/akinyi_sculpture_1786703518419.png';
+import bosiboriImg from '../assets/images/bosibori_sculpture_1786703532369.png';
+import morioImg from '../assets/images/morio_sculpture_1786703547674.png';
+import nyanduseImg from '../assets/images/nyanduse_sculpture_1786703560478.png';
+import wacukaImg from '../assets/images/wacuka_sculpture_1786703573951.png';
 
 const PRESET_SCULPTURE_PHOTOS = [
   {
