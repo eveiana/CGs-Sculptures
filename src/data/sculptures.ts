@@ -1,9 +1,9 @@
 import { Sculpture, User } from '../types';
-import akinyiImg from '../assets/images/akinyi_sculpture_1786703518419.jpg';
-import bosiboriImg from '../assets/images/bosibori_sculpture_1786703532369.jpg';
-import morioImg from '../assets/images/morio_sculpture_1786703547674.jpg';
-import nyanduseImg from '../assets/images/nyanduse_sculpture_1786703560478.jpg';
-import wacukaImg from '../assets/images/wacuka_sculpture_1786703573951.jpg';
+import akinyiImg from '../assets/images/akinyi_sculpture_1786703518419.png';
+import bosiboriImg from '../assets/images/bosibori_sculpture_1786703532369.png';
+import morioImg from '../assets/images/morio_sculpture_1786703547674.png';
+import nyanduseImg from '../assets/images/nyanduse_sculpture_1786703560478.png';
+import wacukaImg from '../assets/images/wacuka_sculpture_1786703573951.png';
 
 export const DEFAULT_USERS: User[] = [
   {
@@ -39,7 +39,7 @@ export const WATU_COLLECTION_STORY = {
   title: 'WATU Clay Sculptures',
   subtitle: 'Hand-moulded portrait sculptures exploring the beauty and fragility of human existence',
   author: 'Ithayu',
-  bio: `In March 2025, I took a much-needed break from Creatives Garage to rest and recharge. During that time, I enrolled in a pottery class and by the time I walked out, I was convinced I could [...]
+  bio: `In March 2025, I took a much-needed break from Creatives Garage to rest and recharge. During that time, I enrolled in a pottery class and by the time I walked out, I was convinced I could sculpt. Meet the WATU collection—my clay squad.`,
   tagline: 'Now, let me introduce you to my clay friends:',
 };
 
@@ -48,7 +48,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     id: 'sculpture-bosibori',
     title: 'Boss-Bori',
     artist: 'Ithayu',
-    artistBio: 'Ithayu is a visionary creative at Creatives Garage Nairobi. In March 2025, after taking a restorative break and enrolling in pottery, she began hand-moulding expressive clay portra[...]
+    artistBio: 'Ithayu is a visionary creative at Creatives Garage Nairobi. In March 2025, after taking a restorative break and enrolling in pottery, she began hand-moulding expressive clay portraits that capture the essence of Nairobi\'s vibrant spirit.',
     year: 2025,
     medium: 'Raw Bisque Terracotta paired with Fired High-Gloss Black Glazed Edition on Natural Cedar Wood Slab Plinth',
     category: 'Ceramic & Mixed',
@@ -67,7 +67,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ],
     endTime: futureDate(1, 14, 15),
     status: 'ending_soon',
-    description: `Boss-Bori is, in every true essence, a BOSS. She's got this unapologetic energy badass loca wrapped in a headscarf that gives off serious Erykah Badu vibes. There's a joint hangi[...]
+    description: `Boss-Bori is, in every true essence, a BOSS. She's got this unapologetic energy badass loca wrapped in a headscarf that gives off serious Erykah Badu vibes. There's a joint hanging from her lips—not just as accessory, but as attitude. She's the one who walks in and commands the room without saying a word. Raw, unfiltered, and absolutely unforgettable.`,
     provenance: 'Created for the WATU Clay Collection (2025) by Ithayu. First studio release from Creatives Garage Nairobi.',
     authenticityCertificate: 'WATU-ITHAYU-2025-BB01 signed original studio certificate with provenance registry',
     estimatedValue: 'KSh 380,000 – KSh 520,000',
@@ -128,7 +128,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ],
     endTime: futureDate(2, 19, 50),
     status: 'live',
-    description: `Don't let her calm demeanor fool you, she's no pushover. She's just mastered the art of minding her business and living soft, with a stash of supplements and self-awareness to k[...]
+    description: `Don't let her calm demeanor fool you, she's no pushover. She's just mastered the art of minding her business and living soft, with a stash of supplements and self-awareness to keep her centered. Wacuka is zen meets strength—peace without passivity.`,
     provenance: 'Second official portrait sculpture in the WATU collection by Ithayu (Creatives Garage Nairobi, 2025).',
     authenticityCertificate: 'WATU-ITHAYU-2025-WC02 authenticated studio stamp',
     estimatedValue: 'KSh 320,000 – KSh 460,000',
@@ -189,7 +189,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ],
     endTime: futureDate(2, 6, 30),
     status: 'live',
-    description: `Akinyi (Named by Jay) was my very first attempt at sculpting and oh boy, did I struggle with the eyes and the lips. I didn't have a proper stand, so I improvised and used the ki[...]
+    description: `Akinyi (Named by Jay) was my very first attempt at sculpting and oh boy, did I struggle with the eyes and the lips. I didn't have a proper stand, so I improvised and used the kitchen towel holder from my studio. She's imperfectly perfect—the genesis of a creative obsession.`,
     provenance: 'The historic Genesis Sculpture (#1) of the WATU Collection by Ithayu (Creatives Garage Nairobi, March 2025).',
     authenticityCertificate: 'WATU-ITHAYU-2025-AK03 inaugural piece certificate of authenticity',
     estimatedValue: 'KSh 300,000 – KSh 420,000',
@@ -250,7 +250,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ],
     endTime: futureDate(3, 8, 45),
     status: 'live',
-    description: `Morio is the first guy in the crew and definitely not the last. His hair? Think Mr. T, but with an extra dose of cool. He doesn't have grills yet, but trust, he's saving up beca[...]
+    description: `Morio is the first guy in the crew and definitely not the last. His hair? Think Mr. T, but with an extra dose of cool. He doesn't have grills yet, but trust, he's saving up because he's got that swagger and the ambition to match.`,
     provenance: 'WATU Collection (Creatives Garage Nairobi, 2025) by Ithayu.',
     authenticityCertificate: 'WATU-ITHAYU-2025-MR04 verified studio certificate',
     estimatedValue: 'KSh 250,000 – KSh 350,000',
@@ -302,7 +302,7 @@ export const INITIAL_SCULPTURES: Sculpture[] = [
     ],
     endTime: futureDate(4, 11, 20),
     status: 'live',
-    description: `Nyanduse (named by my good friend Gakii) is the fifth to join the fold, and she's unapologetically herself. No hair, no problem. In fact, that's exactly what makes her cool, raw[...]
+    description: `Nyanduse (named by my good friend Gakii) is the fifth to join the fold, and she's unapologetically herself. No hair, no problem. In fact, that's exactly what makes her cool, raw, and effortlessly authentic. That tongue out? It's not disrespect—it's freedom.`,
     provenance: 'Fifth sculpture in the WATU Collection by Ithayu (Creatives Garage Nairobi, 2025).',
     authenticityCertificate: 'WATU-ITHAYU-2025-NY05 verified studio provenance stamp',
     estimatedValue: 'KSh 280,000 – KSh 390,000',
